@@ -1,0 +1,347 @@
+##TITLE=Parameter List, ParaVision 360 V3.7
+##JCAMPDX=4.24
+##DATATYPE=Parameter Values
+##ORIGIN=Bruker BioSpin GmbH & Co. KG
+##OWNER=fid
+$$ Write Options: Symbolic Enums, RLE encoded arrays, symbol visibility
+$$ 2026-12-07 11:35:15.397 +0100  fid@czc627716m
+$$ /opt/PV-360.3.7/data/fid/20261207_111923_oth_1264_SequenceTest_1_1/7/acqp
+$$ process /opt/PV-360.3.7/prog/bin/parxserver
+##$ACQ_protocol_name=( 64 )
+<nmrsu_MGE_RAD_FLASH>
+##$ACQ_scan_name=( 64 )
+<nmrsu_MGE_RAD_FLASH (E7)>
+##$ACQ_method=( 40 )
+<User:nmrsu_MGE_RAD_FLASH>
+##$ACQ_patient_pos=Head_Supine
+##$ACQ_time=<1970-01-01T00:00:00,000+0000>
+##$ACQ_abs_time=(1796639695, 645, 60)
+##$ACQ_operator=( 65 )
+<fid>
+##$ACQ_institution=( 48 )
+<Deutsches Primatenzentrum Gottingen>
+##$ACQ_station=( 64 )
+<BAP94/31>
+##$ACQ_system_order_number=( 24 )
+<5118446>
+##$ACQ_sw_version=( 65 )
+<PV-360.3.7>
+##$ACQ_contrast_agent=( 20 )
+<>
+##$ACQ_AtsOffsetsSize=0
+##$SIMUL_ExperimentDurationFactor=0.10000000000000001
+##$GOSI_RepetitionTime=30
+##$PULPROG=( 32 )
+<nmrsu_MGE_RAD_FLASH.ppg>
+##$ACQ_experiment_mode=SingleExperiment
+##$ACQ_DS_enabled=Yes
+##$ACQ_switch_pll_enabled=No
+##$ACQ_GradRes=1
+##$ACQ_dim_desc=( 2 )
+Spatial Spatial
+##$ACQ_size=( 2 )
+1024 1
+##$ACQ_ns_list_size=1
+##$ACQ_ns=1
+##$ACQ_ns_list=( 1 )
+1
+##$ACQ_phase_factor=1
+##$ACQ_scan_size=One_scan
+##$NI=1
+##$NA=1
+##$NAE=1
+##$NR=1
+##$DS=0
+##$SW_h=0
+##$ACQ_O1_list_size=1
+##$ACQ_O1_list=( 1 )
+0
+##$ACQ_O1B_list_size=1
+##$ACQ_O1B_list=( 1 )
+0
+##$ACQ_O2_list_size=1
+##$ACQ_O2_list=( 1 )
+0
+##$ACQ_O3_list_size=1
+##$ACQ_O3_list=( 1 )
+0
+##$NUCLEUS=( 8 )
+<1H>
+##$ACQ_vd_list_size=0
+##$ACQ_vp_list_size=0
+##$ACQ_completed=Yes
+##$ACQ_word_size=_32_BIT
+##$NECHOES=1
+##$ACQ_n_echo_images=10
+##$ACQ_n_movie_frames=1
+##$ACQ_echo_descr=( 10, 20 )
+<Echo 1> <Echo 2> <Echo 3> <Echo 4> <Echo 5> <Echo 6> <Echo 7> <Echo 8> <Echo 
+9> <Echo 10>
+##$ACQ_movie_descr=( 1, 20 )
+<>
+##$ACQ_fov=( 2 )
+1.6000000000000001 1.6000000000000001
+##$ACQ_read_ext=1
+##$ACQ_slice_angle=( 1 )
+0
+##$ACQ_slice_orient=Arbitrary_Oblique
+##$ACQ_read_offset=( 1 )
+0
+##$ACQ_phase1_offset=( 1 )
+0
+##$ACQ_phase2_offset=( 1 )
+0
+##$ACQ_slice_sepn=( 1 )
+1.1599999999999999
+##$ACQ_slice_sepn_mode=Contiguous
+##$ACQ_slice_thick=1.1599999999999999
+##$ACQ_slice_offset=( 1 )
+0
+##$ACQ_obj_order=( 1 )
+0
+##$ACQ_flip_angle=15
+##$ACQ_echo_time=( 10 )
+1.4858749999999998 3.2358750000000001 4.9858750000000001 6.7358750000000001 
+8.4858750000000001 10.235875 11.985875 13.735875 15.485875 17.235875
+##$ACQ_inter_echo_time=( 1 )
+1.75
+##$ACQ_recov_time=( 1 )
+29.060187500000001
+##$ACQ_inversion_time=( 1 )
+0
+##$ACQ_temporal_delay=( 1 )
+0
+##$ACQ_RF_power=0
+##$ACQ_transmitter_coil=( 16 )
+<>
+##$ACQ_position_X=0
+##$ACQ_position_Y=0
+##$ACQ_position_Z=0
+##$BYTORDA=little
+##$ACQ_adc_overflow=( 2 )
+No No
+##$GRPDLY=-1
+##$FRQLO3=0
+##$FQ1LIST=( 16 )
+<ACQ_O1_list>
+##$FQ2LIST=( 16 )
+<ACQ_O2_list>
+##$FQ3LIST=( 16 )
+<ACQ_O3_list>
+##$FQ8LIST=( 16 )
+<ACQ_O1B_list>
+##$HPPRGN=normal
+##$LOCNUC=( 8 )
+<off>
+##$SOLVENT=( 16 )
+<>
+##$DE=4.75
+##$ACQ_scaling_read=1
+##$ACQ_scaling_phase=1
+##$ACQ_scaling_slice=1
+##$ACQ_grad_matrix_size=1
+##$ACQ_grad_matrix=( 1, 3, 3 )
+-1 0 0 0 1 0 0 0 -1
+##$ACQ_GradientMatrixSize=1
+##$ACQ_GradientMatrix=( 1, 3, 3 )
+-1 0 0 0 1 0 0 0 -1
+##$NSLICES=1
+##$ACQ_phase_encoding_mode=( 2 )
+Read User_Defined_Encoding
+##$ACQ_phase_enc_start=( 2 )
+0 0
+##$ACQ_spatial_size_1=1
+##$ACQ_gradient_amplitude=( 100 )
+23.80008877433113 21.568830451737586 21.568830451737586 -48.751000058895833 
+-48.751000058895833 15.555613577994205 @94*(0)
+##$ACQ_ScanPipeJobSettings=( 2 )
+(STORE_processed, STORE_32bit_signed, DISPLAY_each_accumulation, LOG_none, 
+ACCUM_average, 0, 0, 0, 0, 2010, 2010, NORMALIZE_none, PIPELINE_processed, 0, 
+STREAMING_none, DISPLAY_CoilsSideBySide, 1) (STORE_processed, 
+STORE_32bit_signed, DISPLAY_each_accumulation, LOG_none, ACCUM_average, 0, 0, 
+0, 0, 80, 80, NORMALIZE_none, PIPELINE_processed, 0, STREAMING_none, 
+DISPLAY_CoilsSideBySide, 1)
+##$ACQ_SetupPipeJobSettings=( 2 )
+(DISPLAY_each_accumulation, 10) (DISPLAY_each_accumulation, 1)
+##$ACQ_ScanInnerAccumWeights=( 2, 1 )
+0 0
+##$ACQ_ScanOuterAccumWeights=( 2, 1 )
+0 0
+##$ACQ_ScanOnlineReco=Yes
+##$ACQ_ScanTagFilterLength=( 8 )
+0 0 0 0 0 0 0 0
+##$ACQ_ScanFtDisplay=No
+##$ACQ_jobs_size=2
+##$ACQ_repetition_time=( 1 )
+30
+##$ACQ_scan_type=Scan_Experiment
+##$ACQ_DebugOptions=(20, 0, No)
+##$ACQ_TriggerTimeout=(30, No, No)
+##$ACQ_dim=2
+##$ACQ_RxFilterDefaultOptions=( 2 )
+(Yes, Yes) (Yes, Yes)
+##$ACQ_SetupRecoDisplay=Yes
+##$ACQ_SetupDim=1
+##$ACQ_SetupImageType=MAGNITUDE_IMAGE
+##$ACQ_SetupOnlineReco=Yes
+##$ACQ_SetupShowDigFilling=Yes
+##$ACQ_SetupType=Spectrometer_Parameters
+##$ACQ_SetupFtDisplay=No
+##$ACQ_RxFilterSettings=( 2 )
+(HwFilter_Bypass1, SwFilter_LowPassSmooth_Decim, 300, 8, 3, 120, 
+SwDataExt_Zero, 0) (HwFilter_Bypass1, SwFilter_LowPassSmooth_Decim, 300, 8, 3,
+ 120, SwDataExt_Zero, 0)
+##$ACQ_RxFilterInfo=( 2 )
+(0, 15.375, 11.75, 17.614409345247939, 31) (0, 15.375, 11.75, 
+17.614409345247939, 31)
+##$ACQ_jobs=( 2 )
+(256, 10, 1000, 2010, 101, 100000, 2010, 1, <job0>) (256, 1, 1000, 80, 101, 
+100000, 80, 1, <job1>)
+##$ACQ_preload=0
+##$ACQ_branch_preload=( 10, 2 )
+@18*(1000000) 500 500
+##$ACQ_ReceiverSelect=( 11 )
+No Yes Yes No No No No No No No No
+##$ACQ_ReceiverSelectPerChan=( 1, 11 )
+No Yes Yes No No No No No No No No
+##$ACQ_TxSguSelect=( 11 )
+No Yes Yes No No No No No No No No
+##$ACQ_RfShapes=( 64 )
+(<$ExcPulse1Shape>, 0.0016579918837415259, 0, 0.5, 1, 0 100 100 @21*(0), 0 0 
+90 @21*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<$PVM_FatSupPulShape>, 
+0.0022012167278946614, 0, 0.5, 1, 0 100 100 @21*(0), 0 0 90 @21*(0)) 
+(<sech.exc>, 0.0059467408474866059, 0, 0.5, 1, 0 100 100 @21*(0), 0 0 90 
+@21*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), @24*(0)) (<>, 0, 0, 0.5, 0, @24*(0), 
+@24*(0))
+##$ACQ_WriteServerIOR=( 445 )
+<IOR:010000002600000049444c3a73632e6e6d722e6272756b65722e64652f6163712f41637157726974653a312e300000000100000000000000a0000000010102000d0000003134392e3233362e39392e31000083df0e000000fed28b166b00004dc1000000000300000400000000000000080000000100000000545441010000001c000000010000000100010501000000010001050901010001000000090101000300000018000000010000000e0000003137322e31362e31302e3134300021a20300000014000000010000000a0000003132372e302e302e3100edba>
+##$D=( 64 )
+0.0097617499999999979 0.00015300000000000001 0 0.00047000000000000004 0 0 
+0.00038250000000000003 0.00011 0.0012800000000000001 0.00048400000000000006 0 
+0.00072599999999999997 0.00017899999999999999 0 0 0.018780000000000002 
+0.0012800000000000001 5.9999999999999995e-05 @46*(0)
+##$P=( 64 )
+393.75 @63*(0)
+##$PLW=( 64 )
+@64*(0)
+##$PH_ref=0
+##$BF1=400.30936686905397
+##$SFO1=400.30936686905397
+##$O1=0
+##$BF2=400.30900000000003
+##$SFO2=400.30900000000003
+##$O2=0
+##$BF3=400.30900000000003
+##$SFO3=400.30900000000003
+##$O3=0
+##$BF4=400.30900000000003
+##$SFO4=400.30900000000003
+##$O4=0
+##$BF5=400.30900000000003
+##$SFO5=400.30900000000003
+##$O5=0
+##$BF6=400.30900000000003
+##$SFO6=400.30900000000003
+##$O6=0
+##$BF7=400.30900000000003
+##$SFO7=400.30900000000003
+##$O7=0
+##$BF8=400.30900000000003
+##$SFO8=400.30900000000003
+##$O8=0
+##$NUC1=( 8 )
+<1H>
+##$NUC2=( 8 )
+<off>
+##$NUC3=( 8 )
+<off>
+##$NUC4=( 8 )
+<off>
+##$NUC5=( 8 )
+<off>
+##$NUC6=( 8 )
+<off>
+##$NUC7=( 8 )
+<off>
+##$NUC8=( 8 )
+<off>
+##$L=( 32 )
+0 0 0 0 9 0 0 0 0 0 0 100 108 @19*(0)
+##$ACQ_DriftCompActive=No
+##$ACQ_DriftCompJob=1
+##$ACQ_DriftCompFilterWidth=1
+##$ACQ_DriftCompStep=1
+##$ACQ_DriftCompOffset=0
+##$ACQ_DriftCompDebug=No
+$$ @vis= ACQP ACQ_COMMON ACQ_protocol_name ACQ_scan_name ACQ_method
+$$ @vis= ACQ_patient_pos ACQ_time ACQ_abs_time ACQ_operator ACQ_institution
+$$ @vis= ACQ_station ACQ_system_order_number ACQ_sw_version ACQ_contrast_agent
+$$ @vis= ACQ_contrast ACQ_ATS ACQ_AtsOffsetsSize ACQ_SIMUL
+$$ @vis= SIMUL_ExperimentDurationFactor GOSI_RepetitionTime PULPROG
+$$ @vis= ACQ_experiment_mode ACQ_n_experiments ACQ_experiments ACQ_DS_enabled
+$$ @vis= ACQ_switch_pll_enabled ACQ_GradRes ACQ_dim_desc ACQ_size
+$$ @vis= ACQ_ns_list_size ACQ_ns ACQ_ns_list ACQ_phase_factor ACQ_scan_size NI
+$$ @vis= NA NAE NR DS SW_h ACQ_O1_mode ACQ_O1_list_size ACQ_O1_list
+$$ @vis= ACQ_O1B_list_size ACQ_O1B_list ACQ_O2_mode ACQ_O2_list_size
+$$ @vis= ACQ_O2_list ACQ_O3_mode ACQ_O3_list_size ACQ_O3_list NUCLEUS
+$$ @vis= ACQ_vd_list_size ACQ_vp_list_size ACQ_INFO ACQ_completed
+$$ @vis= ACQ_word_size NECHOES ACQ_n_echo_images ACQ_n_movie_frames
+$$ @vis= ACQ_echo_descr ACQ_movie_descr ACQ_fov ACQ_read_ext ACQ_slice_angle
+$$ @vis= ACQ_slice_orient ACQ_read_offset ACQ_phase1_offset ACQ_phase2_offset
+$$ @vis= ACQ_slice_sepn ACQ_slice_sepn_mode ACQ_slice_thick ACQ_slice_offset
+$$ @vis= ACQ_obj_order ACQ_flip_angle ACQ_echo_time ACQ_inter_echo_time
+$$ @vis= ACQ_recov_time ACQ_inversion_time ACQ_temporal_delay ACQ_RF_power
+$$ @vis= ACQ_transmitter_coil ACQ_position_X ACQ_position_Y ACQ_position_Z
+$$ @vis= BYTORDA ACQ_adc_overflow GRPDLY FRQLO3 HIRES FQ1LIST FQ2LIST FQ3LIST
+$$ @vis= FQ8LIST HPPRGN LOCNUC SOLVENT AVANCE_PARS DE GRAD_PARS
+$$ @vis= ACQ_scaling_read ACQ_scaling_phase ACQ_scaling_slice
+$$ @vis= ACQ_grad_matrix_size ACQ_grad_matrix ACQ_GradientMatrixSize
+$$ @vis= ACQ_GradientMatrix NSLICES ACQ_phase_encoding_mode
+$$ @vis= ACQ_phase_enc_start ACQ_spatial_size_0 ACQ_spatial_phase_0
+$$ @vis= ACQ_spatial_size_1 ACQ_spatial_size_2 ACQ_spatial_phase_2
+$$ @vis= ACQ_gradient_amplitude ACQ_SCAN ACQ_ScanPipeJobSettings
+$$ @vis= ACQ_SetupPipeJobSettings ACQ_ScanInnerAccumWeights
+$$ @vis= ACQ_ScanOuterAccumWeights ACQ_ScanOnlineReco ACQ_ScanTagFilterLength
+$$ @vis= ACQ_ScanFtDisplay ACQ_jobs_size ACQ_repetition_time ACQ_scan_type
+$$ @vis= ACQ_DebugOptions ACQ_TriggerTimeout ACQ_dim
+$$ @vis= ACQ_RxFilterDefaultOptions ACQ_SETUP ACQ_SetupRecoDisplay
+$$ @vis= ACQ_SetupDim ACQ_SetupImageType ACQ_SetupOnlineReco
+$$ @vis= ACQ_SetupShowDigFilling ACQ_SetupType ACQ_SetupFtDisplay ACQ_CONTROL
+$$ @vis= ACQ_RxFilterSettings ACQ_RxFilterInfo ACQ_jobs ACQ_preload
+$$ @vis= ACQ_branch_preload ACQ_ReceiverSelect ACQ_ReceiverSelectPerChan
+$$ @vis= ACQ_TxSguSelect ACQ_RfShapes ACQ_WriteServerIOR D P PLW PH_ref BF1
+$$ @vis= SFO1 O1 BF2 SFO2 O2 BF3 SFO3 O3 BF4 SFO4 O4 BF5 SFO5 O5 BF6 SFO6 O6
+$$ @vis= BF7 SFO7 O7 BF8 SFO8 O8 NUC1 NUC2 NUC3 NUC4 NUC5 NUC6 NUC7 NUC8 L
+$$ @vis= Drift ACQ_DriftCompActive ACQ_DriftCompJob ACQ_DriftCompFilterWidth
+$$ @vis= ACQ_DriftCompStep ACQ_DriftCompOffset ACQ_DriftCompDebug
+##END=
+$$ File finished by PARX at 2026-12-07 11:35:15.399 +0100
