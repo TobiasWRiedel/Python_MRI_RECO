@@ -80,3 +80,5 @@ for e, a in enumerate(ax.flat):
 plt.tight_layout()
 plt.savefig('echoes.png', dpi=200)                     # save as a file
 plt.show()
+
+# ich liebe Jonna
